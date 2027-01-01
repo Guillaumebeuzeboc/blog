@@ -5,7 +5,13 @@
 
 input#js-search__input {
   font-size: 12px;
-  font-family: "Roboto Condensed", Arial, sans-serif;
+  font-family: inherit;
+  background: var(--content-background);
+  color: var(--text);
+  border-color: var(--muted-text);
+}
+input#js-search__input::placeholder {
+  color: var(--muted-text);
 }
 .is-active .search__input {
   transform: translateY(0);
@@ -23,14 +29,14 @@ input#js-search__input {
   display: none;
 }
 .search__results > li {
-  border-top: 1px solid #f0f0f0;
+  border-top: 1px solid var(--border);
 }
 .search__results > li > a {
   display: block;
   padding: 10px;
 }
 .search__result-date {
-  color: #BBB;
+  color: var(--muted-text);
   position: absolute;
   right: 12px;
 }
