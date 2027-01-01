@@ -27,7 +27,7 @@ share:
 urls:
     - text: About Me
       url: /about/
-    - text: My Projects
+    - text: Projects
       url: /projects/
 
 url: "https://guillaumebeuzeboc.github.io/"

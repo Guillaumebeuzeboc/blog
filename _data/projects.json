@@ -8,6 +8,14 @@
 		"tags": ["AI","Web Apps","PWA","GitHub Pages"]
 	},
 	{
+		"slug": "scripts",
+		"name": "Scripts — My shortcuts for Ubuntu, LXD, and ROS 2",
+		"image": "placeholder.jpg",
+		"url": "https://github.com/Guillaumebeuzeboc/scripts",
+		"date": "January 2026",
+		"tags": ["Shell","Ubuntu","LXD","ROS","GitHub Pages"]
+	},
+	{
 		"slug": "colcon-in-container-roscon-france-2024",
 		"name": "ROSCon France 2024 - Colcon-in-container",
 		"image": "roscon-france-2024.jpg",
