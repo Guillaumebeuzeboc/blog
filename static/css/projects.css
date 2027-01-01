@@ -15,7 +15,7 @@ h3.project-headlines {
 
 span.tags {
   font-size: 10px;
-  border-bottom: 1px #888 dotted;
+  border-bottom: 1px var(--muted-text) dotted;
   margin: 0 5px;
 }
 span.tags:first-child {
@@ -67,7 +67,7 @@ span.tag-cloud {
   display: inline;
 }
 .tag-cloud.active {
-  background: #ccc;
+  background: var(--accent-green);
 }
 .project-item.not-show {
   display: none;
@@ -75,6 +75,6 @@ span.tag-cloud {
 a.project-detail:hover {
   text-decoration: none;
 }
-a.project-detail:hover h3 {
-  color: #62A253;
+a.project-detail:hover h3, a.project-detail:focus h3 {
+  color: var(--link-hover);
 }
