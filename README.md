@@ -7,16 +7,17 @@ Source code for my personal blog at [blog.beuzeboc.com](https://blog.beuzeboc.co
 ### Prerequisites
 
 - Ruby (with `ruby-dev`)
-- Bundler (`gem install bundler`)
+- Bundler 2.6.7 (`gem install bundler -v 2.6.7`)
 
 ```bash
 sudo apt-get install ruby ruby-dev
-gem install bundler
+gem install bundler -v 2.6.7
 ```
 
 ### Install dependencies
 
 ```bash
+bundle config set --local path vendor/bundle
 bundle install
 ```
 

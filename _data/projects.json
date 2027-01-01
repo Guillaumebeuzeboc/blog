@@ -1,5 +1,13 @@
 [
 	{
+		"slug": "ai-web-apps",
+		"name": "AI Web Apps — Vibe coding straight to production",
+		"image": "ai-web-apps.png",
+		"url": "https://phone.beuzeboc.com/",
+		"date": "December 2026",
+		"tags": ["AI","Web Apps","PWA","GitHub Pages"]
+	},
+	{
 		"slug": "colcon-in-container-roscon-france-2024",
 		"name": "ROSCon France 2024 - Colcon-in-container",
 		"image": "roscon-france-2024.jpg",
@@ -17,7 +25,7 @@
 	},
 	{
 		"slug": "projects",
-		"name": "Harciot",
+		"name": "Haricot",
 		"image": "placeholder.jpg",
 		"url": "https://github.com/Guillaumebeuzeboc/Haricot",
 		"date": "March 2019",
